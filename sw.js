@@ -1,6 +1,6 @@
 // Menyimpan aplikasi di HP supaya bisa dibuka tanpa internet.
 // VERSI diisi otomatis oleh: node perbarui-versi.js (jalankan setiap sebelum rilis).
-const VERSI = 'a6efecbb92';
+const VERSI = '8bca204e46';
 const BERKAS = [
   './', 'style.css', 'hitung.js', 'gambar.js', 'pasang.js', 'app.js', 'manifest.webmanifest',
   'ikon/ikon-192.png', 'ikon/ikon-512.png', 'ikon/ikon-180.png',

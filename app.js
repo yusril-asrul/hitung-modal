@@ -157,7 +157,7 @@
       cek: () => (d.laku ? '' : 'Isi dulu sehari laku berapa porsi.'),
     },
     5: {
-      judul: () => [`${aman(d.menu)} dijual berapa?`, 'Belum jualan? Isi harga yang kamu mau.'],
+      judul: () => [`<span class="nama-menu">${aman(d.menu)}</span> dijual berapa?`, 'Belum jualan? Isi harga yang kamu mau.'],
       tampil: () => `<div class="pajangan">${Gambar.menu(d.menu)}</div>
         <div class="papan">Harga satu porsi${uang('harga', 'Harga jual satu porsi')}</div>${maksud('harga')}`,
       total: () => ['Modal per porsi', rp(hitung(d).modal)],
@@ -165,7 +165,7 @@
       tombol: 'Lihat hasilnya',
     },
     6: {
-      judul: () => [`Modal seporsi ${aman(d.menu)}`, '', rp(hitung(d).modal)],
+      judul: () => [`Modal seporsi <span class="nama-menu">${aman(d.menu)}</span>`, '', rp(hitung(d).modal)],
       tampil: () => {
         const h = hitung(d), upah = d.biaya.find((b) => b.id === 'upah').jumlah;
         const jadi = h.untung > 0 ? `Untung ${rp(h.untung)}` : h.untung < 0 ? `Rugi ${rp(h.untung)}` : 'Pas balik modal';
